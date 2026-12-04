@@ -1,4 +1,6 @@
-from decimal import Decimal, ROUND_CEILING, ROUND_HALF_UP
+import csv
+import sys
+from decimal import Decimal, InvalidOperation, ROUND_CEILING, ROUND_HALF_UP
 
 
 ZONES = {
@@ -44,29 +46,42 @@ def shipping_fee(
 
     return base_fee.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 
+
 def main(argv: list[str]) -> int:
-    import sys
-    if len(argv) != 4:
-        print("Usage: shipping.py <governorate> <weight_kg> <order_total>")
+    """Read the orders CSV in argv[1] and print the fee for each order.
+
+    Prints '<order_id>: <fee> EGP' or '<order_id>: ERROR <CODE>' per row.
+    Returns 1 if any row had an error, otherwise 0 (SPEC.md).
+    """
+    if len(argv) != 2:
+        print("Usage: python shipping.py orders.csv")
         return 1
 
-    governorate = argv[1]
-    try:
-        weight_kg = Decimal(argv[2])
-        order_total = Decimal(argv[3])
-    except Exception:
-        print("INVALID_INPUT")
-        return 1
+    had_error = False
+    # utf-8-sig also reads files saved by Excel with a BOM.
+    with open(argv[1], encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            order_id = row["order_id"]
+            try:
+                fee = shipping_fee(
+                    row["governorate"],
+                    Decimal(row["weight_kg"]),
+                    Decimal(row["order_total"]),
+                )
+            except InvalidOperation:
+                # Decimal("abc") or Decimal("") is not a ValueError (SPEC rule 7).
+                print(f"{order_id}: ERROR INVALID_NUMBER")
+                had_error = True
+                continue
+            except ValueError as exc:
+                # Error rows are printed, never skipped silently.
+                print(f"{order_id}: ERROR {exc}")
+                had_error = True
+                continue
+            print(f"{order_id}: {fee} EGP")
 
-    try:
-        fee = shipping_fee(governorate, weight_kg, order_total)
-        print(f"Shipping fee: {fee}")
-    except ValueError as e:
-        print(e.args[0])
-        return 1
+    return 1 if had_error else 0
 
-    return 0
 
 if __name__ == "__main__":
-    import sys
-    sys.exit(main(sys.argv))    
+    sys.exit(main(sys.argv))

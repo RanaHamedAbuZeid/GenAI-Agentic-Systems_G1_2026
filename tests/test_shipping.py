@@ -83,3 +83,24 @@ def test_cli_exit_0_when_all_rows_valid(tmp_path):
     )
     assert result.stdout.strip() == "T1: 50.00 EGP"
     assert result.returncode == 0
+
+
+# Check 9 (added after building started, see CRITIQUE.md):
+# a non-numeric weight must be reported, not crash the whole run
+def test_cli_bad_number_is_reported_not_crash(tmp_path):
+    csv_file = tmp_path / "orders.csv"
+    csv_file.write_text(
+        "order_id,customer,governorate,weight_kg,order_total\n"
+        "X1,Ali,Cairo,abc,100.00\n"
+        "X2,Ali,Cairo,1.0,100.00\n",
+        encoding="utf-8",
+    )
+    result = subprocess.run(
+        [sys.executable, str(ROOT / "shipping.py"), str(csv_file)],
+        capture_output=True, text=True, encoding="utf-8",
+    )
+    assert result.stdout.strip().splitlines() == [
+        "X1: ERROR INVALID_NUMBER",
+        "X2: 50.00 EGP",
+    ]
+    assert result.returncode == 1

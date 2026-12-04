@@ -27,6 +27,8 @@ shipping fee in EGP. A command reads `orders.csv` and prints the fee for each or
 4. Free shipping (0.00) when the order total is **1,500.00 EGP or more**.
 5. Weight must be above 0, otherwise `INVALID_WEIGHT`.
 6. Money and weight use `Decimal`, never `float`.
+7. *(Added after building started, see CRITIQUE.md)* In the command, a weight or total that is
+   not a number (e.g. `abc` or empty) → `<order_id>: ERROR INVALID_NUMBER`; the run carries on.
 
 ## Edge cases
 - Weight exactly 2.0 → no extra fee (boundary of rule 2).
@@ -35,6 +37,7 @@ shipping fee in EGP. A command reads `orders.csv` and prints the fee for each or
 - `"  gIZa "` → treated as Giza.
 - Weight 0 (or negative) → `INVALID_WEIGHT`.
 - Unknown governorate (e.g. "Tanta") → `UNKNOWN_GOVERNORATE`.
+- Weight `abc` in the CSV → `INVALID_NUMBER`, not a crash (added later).
 
 ## Checks (input → expected output)
 | # | Governorate | Weight (kg) | Total (EGP) | Expected |
@@ -47,3 +50,4 @@ shipping fee in EGP. A command reads `orders.csv` and prints the fee for each or
 | 6 | "  gIZa " | 1.0 | 100.00 | 50.00 |
 | 7 | Tanta | 1.0 | 100.00 | UNKNOWN_GOVERNORATE |
 | 8 | Cairo | 0 | 100.00 | INVALID_WEIGHT |
+| 9 | CSV row: Cairo | abc | 100.00 | `X1: ERROR INVALID_NUMBER`, next row still printed, exit 1 (added later) |
