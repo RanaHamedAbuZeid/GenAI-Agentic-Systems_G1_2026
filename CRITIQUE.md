@@ -78,3 +78,8 @@ I would trust Copilot again for small, well-specified pieces: the data generator
 I would not trust inline suggestions for anything that depends on the spec. The inline completion only looked at the open file, guessed a different command, and the result "worked" when I tried it by hand — only the tests I wrote first showed it was wrong.
 The bug I almost missed was my own: `Decimal("abc")` raises `InvalidOperation`, not `ValueError`, so writing the edge cases down matters as much as checking Copilot.
 The line I would add to `.github/copilot-instructions.md`: "The command is `python shipping.py orders.csv` and prints `<order_id>: <fee> EGP` or `<order_id>: ERROR <CODE>` for every row — never `except Exception`."
+
+## Bonus — Step 4 redone with Claude Code
+
+Claude Code read SPEC.md and the tests before writing, so it built the right command first time (11/11 tests at `6915dab`) where Copilot Inline, seeing only the open file, guessed a one-order command.
+It still made up things the SPEC left open (`INVALID_TOTAL`, exit code 2), but said so in its report instead of doing it silently — the gap was in my SPEC, not in the tool. Details: `bonus/BONUS.md`.
