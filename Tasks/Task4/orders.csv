@@ -1,0 +1,37 @@
+order_id,customer,governorate,weight_kg,order_total
+ORDER-001,Maya Hassan,Giza,7.04,633.69
+ORDER-002,يوسف علي,Beheira,3.00,1220.26
+ORDER-003,Maya Hassan,Red Sea,1.54,2909.29
+ORDER-004,مريم أحمد,Cairo,0.82,206.22
+ORDER-005,Nour Samir,Alexandria,2.88,2699.51
+ORDER-006,نور الدين,Red Sea,6.24,1092.48
+ORDER-007,Nour Samir,Giza,2.75,2405.14
+ORDER-008,عمر حسن,Sharqia,0.56,887.07
+ORDER-009,Omar Nabil,Minya,3.34,865.16
+ORDER-010,عمر حسن,Cairo,1.54,536.25
+ORDER-011,Nour Samir,Sharqia,4.17,1853.31
+ORDER-012,نور الدين,Luxor,0.94,2458.70
+ORDER-013,Nour Samir,Giza,4.37,463.13
+ORDER-014,نور الدين,Qalyubia,6.93,1946.00
+ORDER-015,Maya Hassan,Sohag,7.71,414.66
+ORDER-016,يوسف علي,Cairo,3.46,468.33
+ORDER-017,Karim Adel,Beheira,4.39,1507.38
+ORDER-018,ليلى محمود,Minya,4.23,902.77
+ORDER-019,Maya Hassan,Cairo,2.64,1449.73
+ORDER-020,يوسف علي,Gharbia,5.96,1333.51
+ORDER-021,Nour Samir,Sohag,4.38,1465.30
+ORDER-022,مريم أحمد,Cairo,7.51,1750.17
+ORDER-023,Karim Adel,Sharqia,0.82,1703.88
+ORDER-024,نور الدين,Minya,1.17,1156.15
+ORDER-025,Karim Adel,Giza,2.67,2667.40
+ORDER-026,يوسف علي,Qalyubia,1.96,1438.73
+ORDER-027,Lina Farouk,Red Sea,6.24,2875.79
+ORDER-028,ليلى محمود,Cairo,6.47,2144.00
+ORDER-029,Karim Adel,Alexandria,1.91,2721.38
+ORDER-030,يوسف علي,Qena,0.98,624.87
+ORDER-031,Boundary Case,Cairo,2.00,300.00
+ORDER-032,Boundary Case,Giza,2.01,300.00
+ORDER-033,Free Shipping Case,Aswan,1.50,1500.00
+ORDER-034,Spacing Case,  gIZa ,1.00,100.00
+ORDER-035,Unknown Governorate Case,Tanta,1.00,100.00
+ORDER-036,Invalid Weight Case,Cairo,0.00,100.00

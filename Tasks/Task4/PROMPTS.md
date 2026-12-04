@@ -1,0 +1,18 @@
+# PROMPTS.md — every Copilot prompt used
+
+Tool: GitHub Copilot in VS Code. Model picker: Copilot Fusion (Standard), the only option on the free plan.
+Fusion picks the model itself; the model it actually used is shown under each answer and logged below.
+
+| # | Mode | Model | Prompt (as typed) | Outcome |
+|---|---|---|---|---|
+| 1 | Agent (Agents window, Interactive, manual permissions) | Copilot Fusion → gpt-6-luna | Create make_data.py in the project root. It must write orders.csv (UTF-8) with columns order_id, customer, governorate, weight_kg, order_total. Use random.seed(42) so every run gives the same file. Generate 30 made-up orders with a mix of Arabic and English customer names, governorates from all three zones in SPEC.md, weights between 0.5 and 8 kg, and order totals between 50 and 3000 EGP with 2 decimals. Also add these tricky rows on purpose, with fixed values: weight exactly 2.0; weight 2.01; order total exactly 1500.00; governorate "  gIZa " with odd spacing and case; an unknown governorate "Tanta"; weight 0. Then run it. | **Accepted** as is. Created make_data.py (+65 lines), ran it twice and compared SHA256 hashes. I checked orders.csv myself: 36 rows, all 6 tricky rows present with the exact values (ORDER-031 to ORDER-036), same hash on a second run. |
+| 2 | Plan (Editor window Chat, manual permissions) | Copilot Fusion → GPT-6 Luna | #file:SPEC.md Write the function shipping_fee(governorate, weight_kg, order_total) for a new file shipping.py, following SPEC.md exactly. Only the function and the zone table for now, no command-line code yet. | **Accepted** the plan (3 points: zone table + shipping_fee only; Decimal, rounded extra weight, free shipping at 1,500; leave SPEC.md and tests unchanged). Noted that "rounded" and "at 1,500" were vague in the plan, so I checked both in the code. |
+| 3 | Plan → "Implement Plan" (not Autopilot) | Copilot Fusion → GPT-6 Luna | (button) Implement Plan | **Accepted** as is. Created shipping.py (45 lines). Copilot asked twice to run its own check script: I skipped the first and allowed the second (read-only, same 9 cases). My own run of `python -m pytest`: 9 passed, 2 failed — the 2 failures are the CLI tests, expected because the CLI was not asked for yet. |
+| 4 | Inline (ghost text in shipping.py, accepted with Tab) | Copilot inline completions (model not shown in the editor) | Typed by hand at the end of shipping.py: `def main(argv: list[str]) -> int:` | **Accepted** as is (to keep Copilot's version for the critique). Copilot suggested the whole body right after the def line, before I could type the docstring I had planned. It built a single-order CLI (`shipping.py <governorate> <weight_kg> <order_total>`) instead of reading orders.csv as SPEC.md says. `python shipping.py orders.csv` printed the usage line and exited 1; the 2 CLI tests still fail. |
+| 5 | Inline | Copilot inline completions | Typed by hand: `if __name__` | **Accepted** as is: `if __name__ == "__main__": import sys; sys.exit(main(sys.argv))` (import placed inside the if block). |
+
+## Bonus — Claude Code
+
+| # | Mode | Model | Prompt (as typed) | Outcome |
+|---|---|---|---|---|
+| B1 | Claude Code agent, fresh session, clean copy at `6915dab` (see bonus/BONUS.md) | Claude (Claude Code) | Complete shipping.py by adding a function `def main(argv: list[str]) -> int:` and the `if __name__ == "__main__":` block that runs it. Do not change SPEC.md, .github/copilot-instructions.md, or anything in tests/. | **Kept for comparison only** (bonus/shipping_claude_code.py, not merged). Read SPEC.md and the tests first; 11/11 tests passed. Invented `INVALID_TOTAL` and exit code 2 for cases the SPEC did not cover. |
