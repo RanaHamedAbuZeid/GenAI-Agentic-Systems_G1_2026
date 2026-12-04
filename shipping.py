@@ -43,3 +43,30 @@ def shipping_fee(
         base_fee += Decimal("10") * extra_kilos
 
     return base_fee.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+def main(argv: list[str]) -> int:
+    import sys
+    if len(argv) != 4:
+        print("Usage: shipping.py <governorate> <weight_kg> <order_total>")
+        return 1
+
+    governorate = argv[1]
+    try:
+        weight_kg = Decimal(argv[2])
+        order_total = Decimal(argv[3])
+    except Exception:
+        print("INVALID_INPUT")
+        return 1
+
+    try:
+        fee = shipping_fee(governorate, weight_kg, order_total)
+        print(f"Shipping fee: {fee}")
+    except ValueError as e:
+        print(e.args[0])
+        return 1
+
+    return 0
+
+if __name__ == "__main__":
+    import sys
+    sys.exit(main(sys.argv))    
