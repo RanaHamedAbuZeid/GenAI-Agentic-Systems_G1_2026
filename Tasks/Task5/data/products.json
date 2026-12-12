@@ -1,0 +1,10 @@
+[
+  {"id": "P001", "name": "Wireless Mouse", "category": "Accessories", "price": 350.0, "currency": "EGP", "stock": 42},
+  {"id": "P002", "name": "Mechanical Keyboard", "category": "Accessories", "price": 1850.0, "currency": "EGP", "stock": 15},
+  {"id": "P003", "name": "USB-C Hub 7-in-1", "category": "Accessories", "price": 1200.0, "currency": "EGP", "stock": 0},
+  {"id": "P004", "name": "27-inch Monitor", "category": "Displays", "price": 8900.0, "currency": "EGP", "stock": 6},
+  {"id": "P005", "name": "Laptop Stand", "category": "Accessories", "price": 650.0, "currency": "EGP", "stock": 23},
+  {"id": "P006", "name": "Noise-Cancelling Headphones", "category": "Audio", "price": 4500.0, "currency": "EGP", "stock": 9},
+  {"id": "P007", "name": "Webcam 1080p", "category": "Video", "price": 1400.0, "currency": "EGP", "stock": 12},
+  {"id": "P008", "name": "External SSD 1TB", "category": "Storage", "price": 3600.0, "currency": "EGP", "stock": 4}
+]
