@@ -43,9 +43,9 @@
 |:---:|---|---|:---:|
 | **W1** |  Python Foundations | [🎓 Uni Scout — REST API CLI](Tasks/Task1/uni-scout) | ✅ |
 | **W2** |  The Generative AI Landscape |  [File Uploaded](Tasks/Task 2) | ✅ |
-| **W3** |  Generative AI for the Developer | — | ✅ |
-| **W4** |  AI-Assisted Coding | — | ⏳ |
-| **W5** |  Building Gen-AI Powered Apps | — | ⏳ |
+| **W3** |  Generative AI for the Developer | Done | ✅ |
+| **W4** |  AI-Assisted Coding | done | ✅ |
+| **W5** |  Building Gen-AI Powered Apps | done| ✅ |
 | **W7** |  Agent Foundations | — | ⏳ |
 | **W8** |  Frameworks & Orchestration | — | ⏳ |
 | **W9** |  Multi-Agent Teams & Landscape | — | ⏳ |
