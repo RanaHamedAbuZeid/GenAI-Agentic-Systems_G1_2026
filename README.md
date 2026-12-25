@@ -46,6 +46,7 @@
 | **W3** |  Generative AI for the Developer | Done | ✅ |
 | **W4** |  AI-Assisted Coding | done | ✅ |
 | **W5** |  Building Gen-AI Powered Apps | done| ✅ |
+| **W6** |  Northstar University model | done | ✅ |
 | **W7** |  Agent Foundations | — | ⏳ |
 | **W8** |  Frameworks & Orchestration | — | ⏳ |
 | **W9** |  Multi-Agent Teams & Landscape | — | ⏳ |
