@@ -1,0 +1,40 @@
+Indexed 15 chunks from UniGuide_Computer_Science_Student_Guide_Sample.docx
+======================================================================
+Q1: What is the minimum attendance requirement?
+Tools used: search_university_docs
+Answer: Students are expected to attend at least **75% of lectures and practical sessions in each course**. (Source: UniGuide_Computer_Science_Student_Guide_Sample.docx - 2. Attendance Policy)
+Retrieved from: UniGuide_Computer_Science_Student_Guide_Sample.docx - 2. Attendance Policy; UniGuide_Computer_Science_Student_Guide_Sample.docx - 7. Frequently Asked Questions; UniGuide_Computer_Science_Student_Guide_Sample.docx - 3. Course Registration Rules
+======================================================================
+Q2: What are the prerequisites for Machine Learning?
+Tools used: search_university_docs
+Answer: Machine Learning (CS301) requires **CS102 (Python Programming)** and **STAT201 (Statistics)**. (Source: UniGuide_Computer_Science_Student_Guide_Sample.docx - 4. Computer Science Study Plan – Sample Courses)
+Retrieved from: UniGuide_Computer_Science_Student_Guide_Sample.docx - 4. Computer Science Study Plan – Sample Courses; UniGuide_Computer_Science_Student_Guide_Sample.docx - 7. Frequently Asked Questions
+======================================================================
+Q3: How many credits is Database Systems?
+Tools used: search_university_docs
+Answer: Database Systems (CS201) is worth **3 credits**. (Source: UniGuide_Computer_Science_Student_Guide_Sample.docx - 7. Frequently Asked Questions)
+Retrieved from: UniGuide_Computer_Science_Student_Guide_Sample.docx - 7. Frequently Asked Questions; UniGuide_Computer_Science_Student_Guide_Sample.docx - 4. Computer Science Study Plan – Sample Courses; UniGuide_Computer_Science_Student_Guide_Sample.docx - 5. Sample Semester Plan
+======================================================================
+Q4: Calculate my GPA: 3.7 in a 3-credit course and 3.0 in another 3-credit course.
+Tools used: calculate_gpa
+Answer: Your GPA is **3.35** across 6 credits.
+======================================================================
+Q5: Can I register for Machine Learning if I have not passed Statistics?
+Tools used: search_university_docs
+Answer: No. Statistics (STAT201) is listed as a prerequisite for Machine Learning (CS301), along with Python Programming (CS102). (Source: UniGuide_Computer_Science_Student_Guide_Sample.docx - 4. Computer Science Study Plan – Sample Courses)
+Retrieved from: UniGuide_Computer_Science_Student_Guide_Sample.docx - 7. Frequently Asked Questions; UniGuide_Computer_Science_Student_Guide_Sample.docx - 4. Computer Science Study Plan – Sample Courses
+======================================================================
+Q6: What is the university's scholarship policy?
+Tools used: search_university_docs
+Answer: I couldn’t find a scholarship policy in the available university documents. Please contact the Academic Advising Office for guidance.
+Retrieved from: UniGuide_Computer_Science_Student_Guide_Sample.docx - Introduction; UniGuide_Computer_Science_Student_Guide_Sample.docx - 2. Attendance Policy; UniGuide_Computer_Science_Student_Guide_Sample.docx - 1. Program Overview
+======================================================================
+Q7: Hello, my name is Sara. I am a second-year student.
+Tools used: none
+Answer: Hi Sara, nice to meet you! I’ll keep in mind that you’re a second-year student. What can I help you with?
+======================================================================
+Q7: What is my name and which year am I in?
+Tools used: none
+Answer: Your name is Sara, and you’re a second-year student.
+
+Saved to test_results.txt

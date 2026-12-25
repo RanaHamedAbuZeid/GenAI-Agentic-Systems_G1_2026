@@ -1,0 +1,92 @@
+[
+  {
+    "text": "Introduction\nNORTHSTAR UNIVERSITY\nComputer Science Student Guide\nSAMPLE DOCUMENT FOR THE UNIGUIDE ACADEMIC ADVISOR PROJECT\nImportant: Northstar University is fictional. This document is an educational sample created for testing document upload, chunking, retrieval, and answer generation in a RAG application.",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "Introduction",
+    "id": 0
+  },
+  {
+    "text": "1. Program Overview\nProgram: Bachelor of Science in Computer Science\nProgram duration: 4 years\nAcademic year: Two semesters\nTotal credits required for graduation: 120 credits\nAcademic advising office: Student Affairs, Building A, Room 105",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "1. Program Overview",
+    "id": 1
+  },
+  {
+    "text": "2. Attendance Policy\nStudents are expected to attend at least 75% of the lectures and practical sessions for each course. A student whose attendance falls below 75% may be prevented from taking the final examination. Students with documented exceptional circumstances should contact Student Affairs.",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "2. Attendance Policy",
+    "id": 2
+  },
+  {
+    "text": "3. Course Registration Rules\nStudents register for courses during the registration period announced by the university. A student must complete all listed prerequisite courses before registering for a course that has prerequisites. Registration is subject to course availability and approval by the academic advising office.\nStudents should review their study plan before registration. If a prerequisite is missing, the student should contact an academic advisor rather than attempting to bypass the requirement.",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "3. Course Registration Rules",
+    "id": 3
+  },
+  {
+    "text": "4. Computer Science Study Plan – Sample Courses\nCode: CS101 | Course: Introduction to Programming | Credits: 3 | Prerequisites: None | Description: Introduces programming concepts, variables, conditions, loops, and functions.",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "4. Computer Science Study Plan – Sample Courses",
+    "id": 4
+  },
+  {
+    "text": "4. Computer Science Study Plan – Sample Courses\nCode: CS102 | Course: Python Programming | Credits: 3 | Prerequisites: CS101 | Description: Covers Python syntax, data structures, functions, files, and basic problem solving.",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "4. Computer Science Study Plan – Sample Courses",
+    "id": 5
+  },
+  {
+    "text": "4. Computer Science Study Plan – Sample Courses\nCode: MATH101 | Course: Calculus I | Credits: 3 | Prerequisites: None | Description: Introduces limits, derivatives, and basic integration.",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "4. Computer Science Study Plan – Sample Courses",
+    "id": 6
+  },
+  {
+    "text": "4. Computer Science Study Plan – Sample Courses\nCode: STAT201 | Course: Statistics | Credits: 3 | Prerequisites: MATH101 | Description: Covers descriptive statistics, probability, probability distributions, and statistical reasoning.",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "4. Computer Science Study Plan – Sample Courses",
+    "id": 7
+  },
+  {
+    "text": "4. Computer Science Study Plan – Sample Courses\nCode: CS201 | Course: Database Systems | Credits: 3 | Prerequisites: CS102 | Description: Introduces relational databases, SQL, tables, keys, joins, and database design.",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "4. Computer Science Study Plan – Sample Courses",
+    "id": 8
+  },
+  {
+    "text": "4. Computer Science Study Plan – Sample Courses\nCode: CS301 | Course: Machine Learning | Credits: 3 | Prerequisites: CS102 and STAT201 | Description: Introduces supervised learning, classification, regression, model evaluation, and basic clustering.",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "4. Computer Science Study Plan – Sample Courses",
+    "id": 9
+  },
+  {
+    "text": "4. Computer Science Study Plan – Sample Courses\nCode: CS302 | Course: Web Development | Credits: 3 | Prerequisites: CS102 | Description: Introduces HTTP, HTML, CSS, JavaScript, and server-side web application concepts.",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "4. Computer Science Study Plan – Sample Courses",
+    "id": 10
+  },
+  {
+    "text": "5. Sample Semester Plan\nSemester 1\nCS101 – Introduction to Programming (3 credits)\nMATH101 – Calculus I (3 credits)\nTotal: 6 credits\nSemester 2\nCS102 – Python Programming (3 credits)\nSTAT201 – Statistics (3 credits)\nTotal: 6 credits\nNote: This is a simplified sample plan, not a complete official degree plan. Students should consult the academic advising office for their individual registration plan.",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "5. Sample Semester Plan",
+    "id": 11
+  },
+  {
+    "text": "6. GPA Calculation\nFor this sample university, GPA is calculated on a 4.0 scale using the following formula:\nGPA = Sum of (course grade points × course credits) ÷ Total attempted credits.\nExample: A student earns 3.7 grade points in a 3-credit course and 3.0 grade points in another 3-credit course.\nGPA = ((3.7 × 3) + (3.0 × 3)) ÷ 6 = 3.35.\nThis example explains the calculation only. It does not define the university's full grading scale or academic standing rules.",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "6. GPA Calculation",
+    "id": 12
+  },
+  {
+    "text": "7. Frequently Asked Questions\nWhat is the minimum attendance requirement?\nStudents are expected to attend at least 75% of lectures and practical sessions in each course.\nCan I register for Machine Learning after completing Python Programming only?\nNo. The sample study plan lists both Python Programming (CS102) and Statistics (STAT201) as prerequisites.\nHow many credits is Database Systems?\nDatabase Systems (CS201) is worth 3 credits.\nWhere can I ask about a registration problem?\nContact the academic advising office in Student Affairs, Building A, Room 105.\nHow is GPA calculated?\nMultiply each course's grade points by its credits, add the results, and divide by the total attempted credits.",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "7. Frequently Asked Questions",
+    "id": 13
+  },
+  {
+    "text": "8. Contact Information\nOffice: Student Affairs – Academic Advising\nLocation: Building A, Room 105\nOffice hours: Sunday to Thursday, 9:00 AM to 2:00 PM\nEmail: advising@example.edu (fictional sample address)\nEnd of sample document",
+    "source": "UniGuide_Computer_Science_Student_Guide_Sample.docx",
+    "section": "8. Contact Information",
+    "id": 14
+  }
+]
